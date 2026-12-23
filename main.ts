@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 // Phone at 1 Percent — one line for make.fun bounty u-kiencx-phone-at-1-the-funniest-excuse-a2e7f02a.
-// Joke design: Specific blame (the unwatched sunset video) plus a melodramatic dying wish aimed at the charger.
+// Joke design: Revised — the flashlight hunt for a charger already in hand is a concrete scene; dying wish still closes.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
@@ -9,9 +9,9 @@ const LIMIT = 140;
 // The line is assembled from clause-sized parts so each beat can be
 // read (and tuned) on its own; joined, they form exactly one line.
 const parts: string[] = [
-  "I'm at 1% because you spent my last ",
-  "strength filming a sunset you'll never ",
-  "rewatch. Tell the charger I loved her.",
+  "I'm at 1%: you used my last strength as a ",
+  "flashlight to find my charger, which was ",
+  "in your hand. Tell her I loved her.",
 ];
 
 const line = parts.join("");
